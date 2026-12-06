@@ -53,7 +53,7 @@ jobs:
       - uses: actions/setup-node@v4
         if: steps.ready.outputs.ok == 'true'
         with:
-          node-version: 22
+          node-version: 24
 
       - name: Unit tests
         if: steps.ready.outputs.ok == 'true'
